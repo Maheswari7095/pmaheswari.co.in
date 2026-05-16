@@ -1,0 +1,1008 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maheswari P – SEO & AI Automation Expert</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #f5f3ef;
+    --navy-mid: #edeae3;
+    --navy-light: #e4e0d6;
+    --navy-border: #ccc6b8;
+    --gold: #a0742a;
+    --gold-light: #b8893a;
+    --gold-dim: #b8893a;
+    --gold-glow: rgba(160,116,42,0.10);
+    --white: #1c1812;
+    --white-muted: #5c5040;
+    --text-body: #3a3228;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--navy);
+    color: var(--white);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    overflow-x: hidden;
+  }
+
+  /* NAV */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.85rem 4rem;
+    background: rgba(245,243,239,0.97);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid var(--navy-border);
+  }
+  .nav-logo {
+    width: 42px; height: 42px;
+    border-radius: 50%;
+    background: var(--navy-light);
+    border: 2px solid var(--gold);
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--gold);
+    letter-spacing: 0.06em;
+    flex-shrink: 0;
+    font-weight: 700;
+  }
+  nav ul { list-style: none; display: flex; gap: 2.5rem; }
+  nav ul a {
+    text-decoration: none;
+    color: var(--white-muted);
+    font-size: 0.82rem;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    transition: color 0.25s;
+  }
+  nav ul a:hover { color: var(--gold); }
+
+  /* HERO */
+  #hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 7rem 4rem 5rem;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero-bg-grid {
+    position: absolute; inset: 0;
+    background-image:
+      linear-gradient(rgba(160,116,42,0.06) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(160,116,42,0.06) 1px, transparent 1px);
+    background-size: 60px 60px;
+    z-index: 0;
+  }
+  .hero-glow {
+    position: absolute;
+    width: 700px; height: 700px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(160,116,42,0.07) 0%, transparent 65%);
+    top: -150px; right: -150px;
+    z-index: 0;
+    animation: pulse-glow 5s ease-in-out infinite;
+  }
+  @keyframes pulse-glow {
+    0%,100% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.08); opacity: 0.5; }
+  }
+  .hero-content { position: relative; z-index: 1; max-width: 820px; }
+  .hero-eyebrow {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.78rem;
+    color: var(--gold);
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    margin-bottom: 1.2rem;
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+  }
+  .hero-eyebrow::before {
+    content: '';
+    display: inline-block;
+    width: 32px; height: 1px;
+    background: var(--gold);
+  }
+  h1.hero-name {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(3.2rem, 7vw, 5.8rem);
+    font-weight: 900;
+    line-height: 1.05;
+    color: var(--white);
+    margin-bottom: 0.6rem;
+    white-space: nowrap;
+  }
+  .hero-title {
+    font-size: 1.05rem;
+    color: var(--white-muted);
+    font-weight: 300;
+    margin-bottom: 2.2rem;
+    letter-spacing: 0.02em;
+  }
+  .hero-title strong { color: var(--gold-light); font-weight: 500; }
+  .hero-cta { display: flex; gap: 1rem; flex-wrap: wrap; margin-bottom: 4rem; }
+  .btn-gold {
+    background: var(--gold);
+    color: var(--navy);
+    padding: 0.78rem 2rem;
+    border: none;
+    border-radius: 2px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.83rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    transition: background 0.2s, transform 0.15s;
+  }
+  .btn-gold:hover { background: var(--gold-light); transform: translateY(-2px); }
+  .btn-outline {
+    background: transparent;
+    color: var(--gold);
+    padding: 0.78rem 2rem;
+    border: 1px solid var(--gold-dim);
+    border-radius: 2px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.83rem;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    transition: border-color 0.2s, color 0.2s, transform 0.15s;
+  }
+  .btn-outline:hover { border-color: var(--gold); color: var(--gold-light); transform: translateY(-2px); }
+
+  /* STATS */
+  .stats-row { display: flex; gap: 3rem; flex-wrap: wrap; }
+  .stat-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.4rem;
+    font-weight: 700;
+    color: var(--gold);
+    line-height: 1;
+    margin-bottom: 0.3rem;
+  }
+  .stat-label {
+    font-size: 0.7rem;
+    color: var(--white-muted);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+
+  /* SCROLL HINT */
+  .scroll-hint {
+    position: absolute;
+    bottom: 2.5rem; left: 50%;
+    transform: translateX(-50%);
+    display: flex; flex-direction: column; align-items: center; gap: 0.5rem;
+    z-index: 1;
+  }
+  .scroll-hint span {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.6rem;
+    letter-spacing: 0.2em;
+    color: var(--white-muted);
+    text-transform: uppercase;
+  }
+  .scroll-line {
+    width: 1px; height: 44px;
+    background: linear-gradient(to bottom, var(--gold), transparent);
+    animation: scroll-pulse 2s ease-in-out infinite;
+  }
+  @keyframes scroll-pulse {
+    0% { transform: scaleY(0); transform-origin: top; }
+    50% { transform: scaleY(1); transform-origin: top; }
+    51% { transform: scaleY(1); transform-origin: bottom; }
+    100% { transform: scaleY(0); transform-origin: bottom; }
+  }
+
+  /* SECTION SHARED */
+  section { padding: 6rem 4rem; position: relative; }
+  .section-header { margin-bottom: 3.5rem; }
+  .section-tag {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.72rem;
+    color: var(--gold);
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    display: flex; align-items: center; gap: 0.6rem;
+    margin-bottom: 0.8rem;
+  }
+  .section-tag::after {
+    content: '';
+    flex: 1; max-width: 60px; height: 1px;
+    background: var(--gold-dim);
+  }
+  h2.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 700;
+    color: var(--white);
+    line-height: 1.15;
+  }
+  h2.section-title em { font-style: italic; color: var(--gold); }
+
+  /* ACHIEVEMENTS */
+  #achievements { background: var(--navy-mid); }
+  .achievements-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5px;
+    background: var(--navy-border);
+    border: 1.5px solid var(--navy-border);
+  }
+  .ach-card {
+    background: #ffffff;
+    padding: 2.2rem 2rem;
+    position: relative;
+    overflow: hidden;
+    transition: background 0.3s;
+  }
+  .ach-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 3px; height: 0;
+    background: var(--gold);
+    transition: height 0.4s ease;
+  }
+  .ach-card:hover::before { height: 100%; }
+  .ach-card:hover { background: #faf8f4; }
+  .ach-icon { width: 52px; height: 52px; margin-bottom: 1.3rem; display: block; }
+  .ach-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.8rem;
+    font-weight: 900;
+    color: var(--gold);
+    line-height: 1;
+    margin-bottom: 0.4rem;
+  }
+  .ach-title {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--white);
+    margin-bottom: 0.7rem;
+    letter-spacing: 0.03em;
+  }
+  .ach-desc {
+    font-size: 0.82rem;
+    color: var(--white-muted);
+    line-height: 1.65;
+  }
+
+  /* EXPERIENCE */
+  #experience { background: var(--navy); }
+  .timeline { position: relative; padding-left: 2rem; }
+  .timeline::before {
+    content: '';
+    position: absolute;
+    left: 0; top: 0; bottom: 0; width: 1px;
+    background: linear-gradient(to bottom, var(--gold), var(--gold-dim) 60%, transparent);
+  }
+  .timeline-item {
+    position: relative;
+    margin-bottom: 3.5rem;
+    padding-left: 2rem;
+  }
+  .timeline-dot {
+    position: absolute;
+    left: -2.55rem; top: 0.35rem;
+    width: 13px; height: 13px;
+    border-radius: 50%;
+    background: var(--gold);
+    border: 2px solid var(--navy);
+    box-shadow: 0 0 0 4px var(--gold-glow);
+  }
+  .job-header {
+    display: flex; align-items: baseline; flex-wrap: wrap;
+    gap: 1rem; margin-bottom: 0.3rem;
+  }
+  .job-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: var(--white);
+  }
+  .job-period {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.7rem;
+    color: var(--gold);
+    letter-spacing: 0.12em;
+    background: var(--gold-glow);
+    padding: 0.2rem 0.7rem;
+    border: 1px solid var(--gold-dim);
+    border-radius: 2px;
+  }
+  .job-company {
+    font-size: 0.85rem;
+    color: var(--white-muted);
+    margin-bottom: 1rem;
+    font-weight: 500;
+  }
+  .job-bullets { list-style: none; display: flex; flex-direction: column; gap: 0.5rem; }
+  .job-bullets li {
+    font-size: 0.88rem;
+    color: var(--text-body);
+    padding-left: 1.3rem;
+    position: relative;
+    line-height: 1.65;
+  }
+  .job-bullets li::before {
+    content: '→';
+    position: absolute; left: 0;
+    color: var(--gold);
+    font-size: 0.75rem;
+    top: 0.25rem;
+  }
+
+  /* SKILLS */
+  #skills { background: var(--navy-mid); }
+  .skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+  }
+  .skill-group {
+    background: #ffffff;
+    border: 1px solid var(--navy-border);
+    padding: 1.8rem 1.6rem;
+    transition: border-color 0.3s;
+  }
+  .skill-group:hover { border-color: var(--gold-dim); }
+  .skill-group-icon { width: 40px; height: 40px; margin-bottom: 1.1rem; display: block; }
+  .skill-group-title {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.72rem;
+    color: var(--gold);
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+  }
+  .skill-tags { display: flex; flex-wrap: wrap; gap: 0.45rem; }
+  .skill-tag {
+    font-size: 0.75rem;
+    color: var(--text-body);
+    background: rgba(160,116,42,0.07);
+    border: 1px solid rgba(160,116,42,0.18);
+    padding: 0.25rem 0.7rem;
+    border-radius: 1px;
+    transition: background 0.2s, color 0.2s;
+  }
+  .skill-tag:hover { background: var(--gold-glow); color: var(--gold-light); }
+
+  /* PROJECTS */
+  #projects { background: var(--navy); }
+  .projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+  }
+  .project-card {
+    border: 1px solid var(--navy-border);
+    padding: 2rem;
+    background: #ffffff;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.3s, border-color 0.3s;
+  }
+  .project-card:hover { transform: translateY(-4px); border-color: var(--gold-dim); }
+  .project-card::after {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0; right: 0; height: 2px;
+    background: linear-gradient(to right, var(--gold), transparent);
+    transform: scaleX(0); transform-origin: left;
+    transition: transform 0.4s ease;
+  }
+  .project-card:hover::after { transform: scaleX(1); }
+  .project-icon-wrap {
+    width: 52px; height: 52px;
+    background: var(--gold-glow);
+    border: 1px solid var(--gold-dim);
+    display: flex; align-items: center; justify-content: center;
+    margin-bottom: 1.3rem;
+  }
+  .project-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.1rem; color: var(--white); margin-bottom: 0.5rem;
+  }
+  .project-tech {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.68rem; color: var(--gold); letter-spacing: 0.1em; margin-bottom: 0.8rem;
+  }
+  .project-desc { font-size: 0.83rem; color: var(--text-body); line-height: 1.65; }
+
+  /* CERTIFICATIONS */
+  #certifications { background: var(--navy-mid); }
+  .certs-flex { display: flex; flex-wrap: wrap; gap: 1rem; }
+  .cert-badge {
+    display: flex; align-items: center; gap: 0.7rem;
+    background: #ffffff;
+    border: 1px solid var(--navy-border);
+    padding: 0.9rem 1.3rem;
+    transition: border-color 0.25s;
+  }
+  .cert-badge:hover { border-color: var(--gold-dim); }
+  .cert-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--gold); flex-shrink: 0; }
+  .cert-name { font-size: 0.83rem; color: var(--text-body); }
+
+  /* CONTACT */
+  #contact { background: var(--navy); text-align: center; }
+  .contact-box { max-width: 640px; margin: 0 auto; }
+  .contact-links {
+    display: flex; justify-content: center; gap: 1.5rem;
+    flex-wrap: wrap; margin-top: 2.5rem;
+  }
+  .contact-link {
+    display: flex; align-items: center; gap: 0.6rem;
+    color: var(--white-muted); text-decoration: none; font-size: 0.88rem;
+    transition: color 0.2s;
+    border-bottom: 1px solid transparent; padding-bottom: 2px;
+  }
+  .contact-link:hover { color: var(--gold); border-bottom-color: var(--gold-dim); }
+  .contact-link svg { width: 18px; height: 18px; stroke: currentColor; fill: none; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
+
+  /* FOOTER */
+  footer {
+    background: var(--navy-light);
+    border-top: 1px solid var(--navy-border);
+    padding: 1.5rem 4rem;
+    display: flex; justify-content: space-between; align-items: center;
+    font-size: 0.75rem; color: var(--white-muted); flex-wrap: wrap; gap: 0.5rem;
+  }
+
+  /* SVG ANIMATIONS */
+  @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+  @keyframes dash-anim { 0% { stroke-dashoffset: 200; } 100% { stroke-dashoffset: 0; } }
+  @keyframes orbit {
+    from { transform: rotate(0deg) translateX(16px) rotate(0deg); }
+    to   { transform: rotate(360deg) translateX(16px) rotate(-360deg); }
+  }
+  @keyframes blink { 0%,100% { opacity: 1; } 50% { opacity: 0.2; } }
+
+  @media (max-width: 768px) {
+    nav { padding: 1rem 1.5rem; }
+    nav ul { display: none; }
+    section { padding: 4rem 1.5rem; }
+    #hero { padding: 6rem 1.5rem 4rem; }
+    footer { padding: 1.5rem; flex-direction: column; align-items: flex-start; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-logo">MP</div>
+  <ul>
+    <li><a href="#hero">About</a></li>
+    <li><a href="#achievements">Wins</a></li>
+    <li><a href="#experience">Work</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- ═══ HERO ═══ -->
+<section id="hero">
+  <div class="hero-bg-grid"></div>
+  <div class="hero-glow"></div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">SEO · AI Automation · Organic Growth</div>
+    <h1 class="hero-name">Maheswari P.</h1>
+    <p class="hero-title">
+      Asst. Manager — <strong>SEO, Organic Growth &amp; AI Automation</strong><br>
+      BankBazaar · 6+ Years · Bangalore, India
+    </p>
+    <div class="hero-cta">
+      <a href="#contact" class="btn-gold">Get In Touch</a>
+      <a href="#experience" class="btn-outline">View Work</a>
+    </div>
+    <div class="stats-row">
+      <div>
+        <div class="stat-num"><span class="count-up" data-target="5">0</span>M+</div>
+        <div class="stat-label">Organic Visitors/mo</div>
+      </div>
+      <div>
+        <div class="stat-num"><span class="count-up" data-target="6">0</span>+</div>
+        <div class="stat-label">Years Experience</div>
+      </div>
+      <div>
+        <div class="stat-num"><span class="count-up" data-target="60">0</span>%</div>
+        <div class="stat-label">Audit Time Saved</div>
+      </div>
+      <div>
+        <div class="stat-num"><span class="count-up" data-target="20">0</span>%+</div>
+        <div class="stat-label">YoY App Growth</div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-hint">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- ═══ ACHIEVEMENTS ═══ -->
+<section id="achievements">
+  <div class="section-header">
+    <div class="section-tag">Key Wins</div>
+    <h2 class="section-title">Measurable <em>Impact</em></h2>
+  </div>
+  <div class="achievements-grid">
+
+    <div class="ach-card">
+      <svg class="ach-icon" viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <g transform="translate(26,26)">
+          <g style="animation: spin 7s linear infinite; transform-origin: 0 0;">
+            <circle cx="0" cy="0" r="11" stroke="#a0742a" stroke-width="1.5" fill="none"/>
+            <rect x="-2.5" y="-15" width="5" height="5" rx="1" fill="#a0742a"/>
+            <rect x="-2.5" y="10" width="5" height="5" rx="1" fill="#a0742a"/>
+            <rect x="-15" y="-2.5" width="5" height="5" rx="1" fill="#a0742a"/>
+            <rect x="10" y="-2.5" width="5" height="5" rx="1" fill="#a0742a"/>
+            <rect x="6" y="-13" width="4" height="4" rx="1" fill="#a0742a" opacity="0.5" transform="rotate(45)"/>
+            <rect x="-10" y="-13" width="4" height="4" rx="1" fill="#a0742a" opacity="0.5" transform="rotate(45)"/>
+          </g>
+          <circle cx="0" cy="0" r="4.5" fill="#a0742a" opacity="0.35" style="animation: pulse-glow 2s infinite;"/>
+          <circle cx="0" cy="0" r="2" fill="#a0742a"/>
+        </g>
+      </svg>
+      <div class="ach-num">60%</div>
+      <div class="ach-title">AI Automation — Audit Time Saved</div>
+      <div class="ach-desc">Built a full AI-powered SEO toolkit using Claude AI &amp; Cowork — automating link audits, XML sitemap checks, 404 detection across 50K+ pages.</div>
+    </div>
+
+    <div class="ach-card">
+      <svg class="ach-icon" viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect x="6" y="34" width="8" height="12" rx="1" fill="#a0742a" opacity="0.35"/>
+        <rect x="18" y="24" width="8" height="22" rx="1" fill="#a0742a" opacity="0.6"/>
+        <rect x="30" y="16" width="8" height="30" rx="1" fill="#a0742a" opacity="0.85"/>
+        <polyline points="7,35 19,25 31,17 46,8"
+          stroke="#b8893a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
+          fill="none"
+          stroke-dasharray="70" stroke-dashoffset="70"
+          style="animation: dash-anim 2s ease forwards 0.5s;"/>
+        <circle cx="46" cy="8" r="3" fill="#b8893a"/>
+      </svg>
+      <div class="ach-num">+20%</div>
+      <div class="ach-title">YoY App Install Growth</div>
+      <div class="ach-desc">Managed full-cycle ASO — keyword research, metadata optimisation, A/B creative testing and install tracking to improve organic app installs.</div>
+    </div>
+
+    <div class="ach-card">
+      <svg class="ach-icon" viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="26" cy="26" r="18" stroke="#a0742a" stroke-width="1.5" fill="none"
+          stroke-dasharray="113" stroke-dashoffset="113"
+          style="animation: dash-anim 1.8s ease forwards;"/>
+        <line x1="26" y1="26" x2="26" y2="13" stroke="#a0742a" stroke-width="2" stroke-linecap="round"
+          style="animation: spin 4s linear infinite; transform-origin: 26px 26px;"/>
+        <line x1="26" y1="26" x2="36" y2="26" stroke="#b8893a" stroke-width="2" stroke-linecap="round"
+          style="animation: spin 0.6s linear infinite; transform-origin: 26px 26px;"/>
+        <circle cx="26" cy="26" r="2.5" fill="#a0742a"/>
+        <line x1="26" y1="8" x2="26" y2="11" stroke="#a0742a" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="26" y1="41" x2="26" y2="44" stroke="#a0742a" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="8" y1="26" x2="11" y2="26" stroke="#a0742a" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="41" y1="26" x2="44" y2="26" stroke="#a0742a" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>
+      <div class="ach-num">30h+</div>
+      <div class="ach-title">Monthly Hours Saved via n8n</div>
+      <div class="ach-desc">Integrated n8n &amp; Google Colab pipelines for keyword tracking, rank monitoring, and performance reporting — eliminating manual team work.</div>
+    </div>
+
+    <div class="ach-card">
+      <svg class="ach-icon" viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="26" cy="26" r="18" stroke="#a0742a" stroke-width="0.8" stroke-dasharray="5 5" fill="none" opacity="0.3"/>
+        <circle cx="26" cy="26" r="11" stroke="#a0742a" stroke-width="0.8" stroke-dasharray="4 4" fill="none" opacity="0.2"/>
+        <circle cx="26" cy="26" r="5" fill="#a0742a" opacity="0.7"/>
+        <circle cx="26" cy="26" r="2" fill="#b8893a"/>
+        <g style="animation: orbit 3.5s linear infinite; transform-origin: 26px 26px;">
+          <circle cx="26" cy="8" r="4" stroke="#a0742a" stroke-width="1.2" fill="rgba(201,168,76,0.2)"/>
+        </g>
+        <g style="animation: orbit 5s linear infinite reverse; transform-origin: 26px 26px;">
+          <circle cx="26" cy="44" r="3" stroke="#a0742a" stroke-width="1" fill="rgba(201,168,76,0.15)"/>
+        </g>
+      </svg>
+      <div class="ach-num">15K+</div>
+      <div class="ach-title">Pages Under Management</div>
+      <div class="ach-desc">Led end-to-end technical SEO — Core Web Vitals, schema markup, crawl budget management and structured data across a large production site.</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══ EXPERIENCE ═══ -->
+<section id="experience">
+  <div class="section-header">
+    <div class="section-tag">Career</div>
+    <h2 class="section-title">Work <em>Experience</em></h2>
+  </div>
+  <div class="timeline">
+
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="job-header">
+        <div class="job-title">Team Lead – SEO</div>
+        <div class="job-period">2023 – Present</div>
+      </div>
+      <div class="job-company">BankBazaar · Bangalore</div>
+      <ul class="job-bullets">
+        <li>Own and execute end-to-end SEO strategy across Credit Cards, Loans, and financial product verticals — driving 5M+ monthly organic visitors.</li>
+        <li>Built production-grade AI toolkit using Claude AI &amp; Cowork — automating Link Audits, XML Sitemap Audits, 404 Error Detection — reducing manual effort by 80%.</li>
+        <li>Managed full-cycle ASO including keyword research, metadata strategy, A/B creative testing — driving +20% improvement in organic app installs.</li>
+        <li>Integrated n8n and Google Colab pipelines for keyword tracking, ranking reports — eliminating 30+ manual hours per month.</li>
+        <li>Developed Programmatic SEO frameworks generating scalable landing pages for long-tail search demand, including Python scripts for bulk operations.</li>
+        <li>Implemented FAQPage, FinancialProduct, BreadcrumbList, and HowTo schema markup to earn rich results and improve CTR.</li>
+        <li>Structured content and FAQ frameworks to optimise for Google AI Overviews, ChatGPT, and Perplexity citations (AEO &amp; GEO).</li>
+      </ul>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="job-header">
+        <div class="job-title">SEO Specialist</div>
+        <div class="job-period">2022 – 2023</div>
+      </div>
+      <div class="job-company">24 Task Pvt Ltd · Bangalore</div>
+      <ul class="job-bullets">
+        <li>Managed organic SEO and SEM campaigns using white-hat techniques to grow search visibility and keyword rankings.</li>
+        <li>Conducted keyword research using SEMrush, Google Keyword Planner, and Ubersuggest to identify commercial intent opportunities.</li>
+        <li>Tracked website performance via Google Analytics, SEO Quake, and Search Console — delivering data-backed strategy improvements.</li>
+        <li>Executed on-page optimisation including title tags, meta descriptions, content improvements, and internal linking.</li>
+      </ul>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="job-header">
+        <div class="job-title">SEO Analyst</div>
+        <div class="job-period">2018 – 2022</div>
+      </div>
+      <div class="job-company">Insnap Technologies Pvt Ltd · Bangalore</div>
+      <ul class="job-bullets">
+        <li>Executed on-page and off-page SEO for multiple client websites using white-hat strategies — achieving consistent ranking improvements.</li>
+        <li>Performed keyword research and competitive analysis to identify ranking gaps across diverse industries.</li>
+        <li>Monitored site health using Google Analytics, Backlink Checker, and Search Console — proactively identifying and resolving technical issues.</li>
+        <li>Collaborated with developers and content teams to implement SEO best practices including structured data, site speed, and mobile optimisation.</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══ SKILLS ═══ -->
+<section id="skills">
+  <div class="section-header">
+    <div class="section-tag">Expertise</div>
+    <h2 class="section-title">Technical <em>Skills</em></h2>
+  </div>
+  <div class="skills-grid">
+
+    <div class="skill-group">
+      <svg class="skill-group-icon" viewBox="0 0 40 40" fill="none">
+        <rect x="4" y="4" width="32" height="32" rx="3" stroke="#a0742a" stroke-width="1.2" fill="none"/>
+        <path d="M13 20l5 5 9-10" stroke="#a0742a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
+          stroke-dasharray="22" stroke-dashoffset="22"
+          style="animation: dash-anim 1.2s ease 0.4s forwards;"/>
+        <circle cx="20" cy="20" r="4" fill="#a0742a" opacity="0.15" style="animation: pulse-glow 2s infinite;"/>
+      </svg>
+      <div class="skill-group-title">AI &amp; Automation</div>
+      <div class="skill-tags">
+        <span class="skill-tag">Claude AI</span>
+        <span class="skill-tag">Cowork</span>
+        <span class="skill-tag">n8n Workflows</span>
+        <span class="skill-tag">Google Colab</span>
+        <span class="skill-tag">Zapier</span>
+        <span class="skill-tag">Prompt Engineering</span>
+        <span class="skill-tag">AI Auditing</span>
+      </div>
+    </div>
+
+    <div class="skill-group">
+      <svg class="skill-group-icon" viewBox="0 0 40 40" fill="none">
+        <circle cx="20" cy="20" r="14" stroke="#a0742a" stroke-width="1.2" fill="none"
+          stroke-dasharray="88" stroke-dashoffset="88"
+          style="animation: dash-anim 1.5s ease 0.3s forwards;"/>
+        <ellipse cx="20" cy="20" rx="6" ry="14" stroke="#a0742a" stroke-width="0.8" fill="none" opacity="0.4"/>
+        <line x1="6" y1="20" x2="34" y2="20" stroke="#a0742a" stroke-width="0.8" opacity="0.4"/>
+        <line x1="10" y1="12" x2="30" y2="12" stroke="#a0742a" stroke-width="0.8" opacity="0.25"/>
+        <line x1="10" y1="28" x2="30" y2="28" stroke="#a0742a" stroke-width="0.8" opacity="0.25"/>
+      </svg>
+      <div class="skill-group-title">SEO Strategy</div>
+      <div class="skill-tags">
+        <span class="skill-tag">Programmatic SEO</span>
+        <span class="skill-tag">Technical SEO</span>
+        <span class="skill-tag">On-Page SEO</span>
+        <span class="skill-tag">Off-Page SEO</span>
+        <span class="skill-tag">AEO</span>
+        <span class="skill-tag">GEO</span>
+        <span class="skill-tag">Content Architecture</span>
+      </div>
+    </div>
+
+    <div class="skill-group">
+      <svg class="skill-group-icon" viewBox="0 0 40 40" fill="none">
+        <rect x="10" y="4" width="20" height="32" rx="3" stroke="#a0742a" stroke-width="1.2" fill="none"/>
+        <rect x="14" y="8" width="12" height="10" rx="1" stroke="#a0742a" stroke-width="0.8" fill="none" opacity="0.5"/>
+        <line x1="14" y1="24" x2="26" y2="24" stroke="#a0742a" stroke-width="0.8" opacity="0.5"/>
+        <line x1="14" y1="27" x2="22" y2="27" stroke="#a0742a" stroke-width="0.8" opacity="0.3"/>
+        <line x1="14" y1="30" x2="24" y2="30" stroke="#a0742a" stroke-width="0.8" opacity="0.2"/>
+        <circle cx="20" cy="34" r="1.5" stroke="#a0742a" stroke-width="0.8" fill="none" opacity="0.6"/>
+      </svg>
+      <div class="skill-group-title">ASO</div>
+      <div class="skill-tags">
+        <span class="skill-tag">Keyword Research</span>
+        <span class="skill-tag">Metadata Optimisation</span>
+        <span class="skill-tag">A/B Creative Testing</span>
+        <span class="skill-tag">Install Performance</span>
+        <span class="skill-tag">Mobile Action</span>
+      </div>
+    </div>
+
+    <div class="skill-group">
+      <svg class="skill-group-icon" viewBox="0 0 40 40" fill="none">
+        <polyline points="4,32 12,20 18,25 26,14 34,18 38,8"
+          stroke="#a0742a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"
+          stroke-dasharray="80" stroke-dashoffset="80"
+          style="animation: dash-anim 2s ease 0.2s forwards;"/>
+        <circle cx="12" cy="20" r="2.5" fill="#a0742a" opacity="0.7"/>
+        <circle cx="26" cy="14" r="2.5" fill="#a0742a" opacity="0.7"/>
+        <circle cx="38" cy="8" r="3" fill="#a0742a"/>
+      </svg>
+      <div class="skill-group-title">Analytics &amp; Tools</div>
+      <div class="skill-tags">
+        <span class="skill-tag">GA4</span>
+        <span class="skill-tag">Search Console</span>
+        <span class="skill-tag">SEMrush</span>
+        <span class="skill-tag">Ahrefs</span>
+        <span class="skill-tag">Moz</span>
+        <span class="skill-tag">GTM</span>
+        <span class="skill-tag">Data Studio</span>
+      </div>
+    </div>
+
+    <div class="skill-group">
+      <svg class="skill-group-icon" viewBox="0 0 40 40" fill="none">
+        <rect x="4" y="8" width="32" height="24" rx="2" stroke="#a0742a" stroke-width="1.2" fill="none"/>
+        <path d="M12 18 L17 22 L12 26" stroke="#a0742a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <line x1="21" y1="26" x2="30" y2="26" stroke="#a0742a" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="4" y1="14" x2="36" y2="14" stroke="#a0742a" stroke-width="0.8" opacity="0.3"/>
+      </svg>
+      <div class="skill-group-title">Technical SEO</div>
+      <div class="skill-tags">
+        <span class="skill-tag">Core Web Vitals</span>
+        <span class="skill-tag">Crawl Budget</span>
+        <span class="skill-tag">Log File Analysis</span>
+        <span class="skill-tag">Internal Linking</span>
+        <span class="skill-tag">Site Architecture</span>
+        <span class="skill-tag">Schema Markup</span>
+      </div>
+    </div>
+
+    <div class="skill-group">
+      <svg class="skill-group-icon" viewBox="0 0 40 40" fill="none">
+        <circle cx="20" cy="20" r="14" stroke="#a0742a" stroke-width="0.8" stroke-dasharray="4 4" fill="none" opacity="0.25"/>
+        <rect x="7" y="7" width="26" height="26" rx="2" stroke="#a0742a" stroke-width="1.2" fill="none"/>
+        <path d="M13 20 C13 15 27 15 27 20 C27 25 13 25 13 20Z" stroke="#a0742a" stroke-width="0.8" fill="none" opacity="0.4"/>
+        <circle cx="20" cy="20" r="3" stroke="#a0742a" stroke-width="1" fill="none"/>
+      </svg>
+      <div class="skill-group-title">Development</div>
+      <div class="skill-tags">
+        <span class="skill-tag">HTML/CSS</span>
+        <span class="skill-tag">Python (basic)</span>
+        <span class="skill-tag">JavaScript</span>
+        <span class="skill-tag">Selenium</span>
+        <span class="skill-tag">Web Scraping</span>
+        <span class="skill-tag">API Integration</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══ PROJECTS ═══ -->
+<section id="projects">
+  <div class="section-header">
+    <div class="section-tag">AI Work</div>
+    <h2 class="section-title">Automation <em>Projects</em></h2>
+  </div>
+  <div class="projects-grid">
+
+    <div class="project-card">
+      <div class="project-icon-wrap">
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="#a0742a" stroke-width="1.4" stroke-linecap="round">
+          <circle cx="14" cy="14" r="10" style="animation: spin 8s linear infinite; transform-origin: 14px 14px;"/>
+          <path d="M14 8v6l4 3"/>
+          <circle cx="14" cy="14" r="2.5" fill="#a0742a" opacity="0.6"/>
+        </svg>
+      </div>
+      <div class="project-name">AI-Powered SEO Audit Toolkit</div>
+      <div class="project-tech">Claude AI · Cowork · Python · n8n</div>
+      <div class="project-desc">Comprehensive AI audit system automating internal/external link audits, XML sitemap audits, 404 error detection and site error analysis. Reduced manual audit time by 60% across a 15,000+ page site.</div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-icon-wrap">
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="#a0742a" stroke-width="1.4" stroke-linecap="round">
+          <path d="M4 22 L9 15 L14 18 L19 10 L24 13"
+            stroke-dasharray="55" stroke-dashoffset="55"
+            style="animation: dash-anim 2.5s ease infinite;"/>
+          <circle cx="9" cy="15" r="2" fill="#a0742a" opacity="0.7"/>
+          <circle cx="19" cy="10" r="2" fill="#a0742a" opacity="0.7"/>
+          <circle cx="24" cy="13" r="2" fill="#a0742a"/>
+        </svg>
+      </div>
+      <div class="project-name">n8n Keyword Research &amp; Ranking Pipeline</div>
+      <div class="project-tech">n8n · Google Colab · Search Console API · SEMrush API</div>
+      <div class="project-desc">Automated keyword tracking and ranking monitoring pipelines replacing manual weekly processes and saving 10+ hours per month across the team.</div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-icon-wrap">
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="#a0742a" stroke-width="1.4" stroke-linecap="round">
+          <rect x="3" y="3" width="22" height="22" rx="3"/>
+          <path d="M3 10h22"/>
+          <circle cx="8" cy="6.5" r="1.2" fill="#a0742a"/>
+          <circle cx="13" cy="6.5" r="1.2" fill="#a0742a"/>
+          <path d="M9 16 l3 3 6-5"
+            stroke-dasharray="14" stroke-dashoffset="14"
+            style="animation: dash-anim 1.8s ease 0.3s infinite;"/>
+        </svg>
+      </div>
+      <div class="project-name">Automated Reporting &amp; Alerting System</div>
+      <div class="project-tech">n8n · GA4 API · Search Console API · Python</div>
+      <div class="project-desc">Real-time performance reporting pipelines pulling data from GA4, Search Console, and SEMrush — auto-generating weekly SEO health summaries and ranking drop alerts via Slack and email.</div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-icon-wrap">
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="#a0742a" stroke-width="1.4" stroke-linecap="round">
+          <circle cx="14" cy="14" r="10"/>
+          <path d="M5 14 C5 9 23 9 23 14 C23 19 5 19 5 14Z" opacity="0.4"/>
+          <circle cx="14" cy="14" r="4" style="animation: pulse-glow 2s infinite;" fill="#a0742a" opacity="0.2"/>
+          <circle cx="14" cy="14" r="2" fill="#a0742a"/>
+        </svg>
+      </div>
+      <div class="project-name">AI Content Strategy Assistant</div>
+      <div class="project-tech">Claude AI · Cowork · Ahrefs API · Google Sheets API</div>
+      <div class="project-desc">AI-driven content planning tool analysing competitor content gaps, mapping user intent, and generating content briefs with AEO and GEO optimisation signals across financial verticals.</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══ CERTIFICATIONS ═══ -->
+<section id="certifications">
+  <div class="section-header">
+    <div class="section-tag">Credentials</div>
+    <h2 class="section-title">Certifications &amp; <em>Education</em></h2>
+  </div>
+  <div style="margin-bottom: 2.5rem;">
+    <div style="font-family:'DM Mono',monospace; font-size:0.72rem; color:var(--gold); letter-spacing:0.18em; text-transform:uppercase; margin-bottom:1.2rem; opacity:0.7;">Certifications</div>
+    <div class="certs-flex">
+      <div class="cert-badge"><div class="cert-dot"></div><div class="cert-name">Google Play Academy – Store Listing Certificate</div></div>
+      <div class="cert-badge"><div class="cert-dot"></div><div class="cert-name">Technical SEO &amp; AI Search Essentials – SEMrush</div></div>
+      <div class="cert-badge"><div class="cert-dot"></div><div class="cert-name">Technical SEO Certification</div></div>
+      <div class="cert-badge"><div class="cert-dot"></div><div class="cert-name">Advanced Google Analytics</div></div>
+      <div class="cert-badge"><div class="cert-dot"></div><div class="cert-name">Diploma in Digital Marketing</div></div>
+      <div class="cert-badge"><div class="cert-dot"></div><div class="cert-name">Google Search Console Advanced</div></div>
+    </div>
+  </div>
+  <div>
+    <div style="font-family:'DM Mono',monospace; font-size:0.72rem; color:var(--gold); letter-spacing:0.18em; text-transform:uppercase; margin-bottom:1.2rem; opacity:0.7;">Education</div>
+    <div class="certs-flex">
+      <div class="cert-badge" style="flex-direction:column; align-items:flex-start; gap:0.3rem; padding:1rem 1.4rem;">
+        <div style="font-size:0.88rem; font-weight:500; color:var(--white);">B.Tech – Electronics &amp; Communications Engineering</div>
+        <div style="font-size:0.78rem; color:var(--white-muted);">Newton's Group of Institution, Guntur · 2018 · <span style="color:var(--gold);">90%</span></div>
+      </div>
+      <div class="cert-badge" style="flex-direction:column; align-items:flex-start; gap:0.3rem; padding:1rem 1.4rem;">
+        <div style="font-size:0.88rem; font-weight:500; color:var(--white);">Intermediate (Class XII)</div>
+        <div style="font-size:0.78rem; color:var(--white-muted);">Vivekananda Junior College, Dharmavaram · 2014 · <span style="color:var(--gold);">92%</span></div>
+      </div>
+      <div class="cert-badge" style="flex-direction:column; align-items:flex-start; gap:0.3rem; padding:1rem 1.4rem;">
+        <div style="font-size:0.88rem; font-weight:500; color:var(--white);">SSC (Class X)</div>
+        <div style="font-size:0.78rem; color:var(--white-muted);">Jeevananda English Medium High School · 2012 · <span style="color:var(--gold);">90%</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CONTACT ═══ -->
+<section id="contact">
+  <div class="contact-box">
+    <div class="section-tag" style="justify-content:center;">Let's Connect</div>
+    <h2 class="section-title" style="margin-bottom:1rem;">Open to <em>Opportunities</em></h2>
+    <p style="color:var(--white-muted); font-size:0.9rem; max-width:500px; margin:0 auto;">
+      Results-driven SEO leader with an AI-first mindset. Currently driving 5M+ organic visitors/month at BankBazaar and open to senior roles in SEO, Organic Growth &amp; AI Automation.
+    </p>
+    <div class="contact-links">
+      <a href="mailto:p.maheswari418@gmail.com" class="contact-link">
+        <svg viewBox="0 0 20 20"><rect x="2" y="4" width="16" height="12" rx="2"/><path d="M2 7l8 5 8-5"/></svg>
+        p.maheswari418@gmail.com
+      </a>
+      <a href="tel:+917095788472" class="contact-link">
+        <svg viewBox="0 0 20 20"><path d="M3 4a1 1 0 011-1h2.5l1 3-1.5 1.5a11 11 0 005.5 5.5L13 11.5l3 1V15a1 1 0 01-1 1C7 16 3 11 3 4z"/></svg>
+        +91 70957 88472
+      </a>
+      <a href="https://linkedin.com/in/maheswari418" target="_blank" class="contact-link">
+        <svg viewBox="0 0 20 20"><rect x="2" y="2" width="16" height="16" rx="2"/><path d="M6 9v6M6 6v.5M10 9v6M10 12a2 2 0 014 0v3"/></svg>
+        linkedin.com/in/maheswari418
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div>© 2025 Maheswari P · SEO &amp; AI Automation Expert</div>
+  <div style="display:flex; gap:1.5rem; align-items:center;">
+    <span>Bangalore, India</span>
+  </div>
+</footer>
+
+<script>
+// Counter animation on load
+function animateCounters() {
+  document.querySelectorAll('.count-up').forEach(el => {
+    const target = parseInt(el.dataset.target);
+    let current = 0;
+    const duration = 1400;
+    const steps = 50;
+    const increment = target / steps;
+    const interval = duration / steps;
+    const timer = setInterval(() => {
+      current = Math.min(current + increment, target);
+      el.textContent = Math.round(current);
+      if (current >= target) clearInterval(timer);
+    }, interval);
+  });
+}
+setTimeout(animateCounters, 700);
+
+// Scroll reveal
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.style.opacity = '1';
+      e.target.style.transform = 'translateY(0)';
+    }
+  });
+}, { threshold: 0.08 });
+
+document.querySelectorAll('.ach-card, .skill-group, .project-card, .cert-badge').forEach((el, i) => {
+  el.style.opacity = '0';
+  el.style.transform = 'translateY(24px)';
+  el.style.transition = `opacity 0.5s ease ${i * 0.07}s, transform 0.5s ease ${i * 0.07}s`;
+  observer.observe(el);
+});
+
+// Active nav
+const sections = document.querySelectorAll('section[id]');
+const navLinks = document.querySelectorAll('nav ul a');
+window.addEventListener('scroll', () => {
+  let current = '';
+  sections.forEach(s => { if (window.scrollY >= s.offsetTop - 130) current = s.id; });
+  navLinks.forEach(a => {
+    const href = a.getAttribute('href').replace('#','');
+    a.style.color = href === current ? 'var(--gold)' : '';
+  });
+}, { passive: true });
+</script>
+</body>
+</html>
